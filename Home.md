@@ -1,1 +1,3 @@
+# Crecto Wiki
+
 [performance](performance)
