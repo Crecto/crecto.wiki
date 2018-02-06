@@ -1,5 +1,14 @@
 Vs raw [crystal-pg](https://github.com/will/crystal-pg)
-
+---
+* Mac OS
+* 2.8GHz i7
+* 16 GB 1600MHz DDR3
+---
+* Postgres 9.6
+* Crystal 0.41.1
+* Crecto 0.8.4
+* Crystal-pg 0.14.1
+---
 ```
                            user     system      total        real
 insert crecto :        0.590000   0.220000   0.810000 (  3.817000)
